@@ -119,7 +119,7 @@ if (!accesoConcedido) {
     if (respuestaContinuar) {
       continuarCargando = respuestaContinuar.toLowerCase(); // pasa todo a minusculas para aceptar 'si', 'Si' o 'SI'
     } else {
-      continuarCargando = "no"; // si aprietan Cancelar (null), corta el bucle sin tirar error
+      continuarCargando = "no"; // si aprietan cancelar corta el bucle sin tirar error
     }
   } while (continuarCargando === "si");
 
